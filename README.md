@@ -14,7 +14,7 @@
 
 
     OS ......... Linux Mint
-    Host ....... Faizan / f3r33n
+    Host ....... Faizen / f3r33n
     Uptime ..... 21 years
     Kernel ..... MirAI AI Builder Track 2026
     Field ...... Biotechnology
